@@ -75,7 +75,7 @@ This file outlines the public-facing UI and artist dashboard capabilities planne
 ### 🖼️ Art Listings System
 
 - Upload images, videos, descriptions
-- Choose minimalist CSS layout via Tailwind presets
+- Choose minimalist themes that complement the art style 
 - Support direct sales or gallery-based info
 - Enable purchase of prints, commissions, services
 - Shipping label generator (PDF and mobile-print ready)
